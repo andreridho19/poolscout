@@ -1,0 +1,23 @@
+{
+  "inputMint": "So11111111111111111111111111111111111111112",
+  "inAmount": "100000000",
+  "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "outAmount": "7215000",
+  "otherAmountThreshold": "7142850",
+  "swapMode": "ExactIn",
+  "slippageBps": 100,
+  "priceImpactPct": "0.0000197821485087619058889229",
+  "routePlan": [
+    {
+      "swapInfo": {
+        "label": "Phoenix",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "inAmount": "100000000",
+        "outAmount": "7215000"
+      },
+      "percent": 100
+    }
+  ],
+  "contextSlot": 476396251
+}

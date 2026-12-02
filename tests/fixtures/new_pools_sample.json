@@ -1,0 +1,245 @@
+{
+  "data": [
+    {
+      "id": "solana_6vkzDMB9mvt3FDhchx3zRqHDCit2oXQ7zsZTjbnaQ3eR",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "0.000002714534826134738704236583895354654559310049675373126443717616",
+        "base_token_price_native_currency": "0.0000000375874661391698",
+        "quote_token_price_usd": "72.21914922607483436828634341264499724032814392",
+        "quote_token_price_native_currency": "1.0",
+        "base_token_price_quote_token": "0.00000003758746614",
+        "quote_token_price_base_token": "26604613.2585113",
+        "address": "6vkzDMB9mvt3FDhchx3zRqHDCit2oXQ7zsZTjbnaQ3eR",
+        "name": "Anthropic / SOL",
+        "pool_created_at": "2026-12-02T02:03:10Z",
+        "fdv_usd": null,
+        "market_cap_usd": null,
+        "price_change_percentage": {
+          "m5": "16.022",
+          "m15": "16.022",
+          "m30": "16.022",
+          "h1": "16.022",
+          "h6": "16.022",
+          "h24": "16.022"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 4,
+            "sells": 0,
+            "buyers": 4,
+            "sellers": 0,
+            "unique_traders": 4
+          },
+          "m15": {
+            "buys": 4,
+            "sells": 0,
+            "buyers": 4,
+            "sellers": 0,
+            "unique_traders": 4
+          },
+          "m30": {
+            "buys": 4,
+            "sells": 0,
+            "buyers": 4,
+            "sellers": 0,
+            "unique_traders": 4
+          },
+          "h1": {
+            "buys": 4,
+            "sells": 0,
+            "buyers": 4,
+            "sellers": 0,
+            "unique_traders": 4
+          },
+          "h6": {
+            "buys": 4,
+            "sells": 0,
+            "buyers": 4,
+            "sellers": 0,
+            "unique_traders": 4
+          },
+          "h24": {
+            "buys": 4,
+            "sells": 0,
+            "buyers": 4,
+            "sellers": 0,
+            "unique_traders": 4
+          }
+        },
+        "volume_usd": {
+          "m5": "346.0063273991",
+          "m15": "346.0063273991",
+          "m30": "346.0063273991",
+          "h1": "346.0063273991",
+          "h6": "346.0063273991",
+          "h24": "346.0063273991"
+        },
+        "reserve_in_usd": "2097.8002"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_Yn4XdxeT6dVYq5qTWpVBKwQFuYyCQRMngJzzqfHpump",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "pump-fun",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "solana_2XKNAek8Bj7GsLXinJ7LaWy6PotdycwqsuaVVd45pQGz",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "0.0000013379958908668242170010590347962142027259642064840502083664368",
+        "base_token_price_native_currency": "0.0000000185268852541915",
+        "quote_token_price_usd": "72.21914922607483436828634341264499724032814392",
+        "quote_token_price_native_currency": "1.0",
+        "base_token_price_quote_token": "0.00000001852688525",
+        "quote_token_price_base_token": "53975613.6166365",
+        "address": "2XKNAek8Bj7GsLXinJ7LaWy6PotdycwqsuaVVd45pQGz",
+        "name": "ORACLE / SOL",
+        "pool_created_at": "2026-12-02T02:03:05Z",
+        "fdv_usd": null,
+        "market_cap_usd": null,
+        "price_change_percentage": {
+          "m5": "-33.888",
+          "m15": "-33.888",
+          "m30": "-33.888",
+          "h1": "-33.888",
+          "h6": "-33.888",
+          "h24": "-33.888"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 1,
+            "sells": 0,
+            "buyers": 1,
+            "sellers": 0,
+            "unique_traders": 1
+          },
+          "m15": {
+            "buys": 1,
+            "sells": 0,
+            "buyers": 1,
+            "sellers": 0,
+            "unique_traders": 1
+          },
+          "m30": {
+            "buys": 1,
+            "sells": 0,
+            "buyers": 1,
+            "sellers": 0,
+            "unique_traders": 1
+          },
+          "h1": {
+            "buys": 1,
+            "sells": 0,
+            "buyers": 1,
+            "sellers": 0,
+            "unique_traders": 1
+          },
+          "h6": {
+            "buys": 1,
+            "sells": 0,
+            "buyers": 1,
+            "sellers": 0,
+            "unique_traders": 1
+          },
+          "h24": {
+            "buys": 1,
+            "sells": 0,
+            "buyers": 1,
+            "sellers": 0,
+            "unique_traders": 1
+          }
+        },
+        "volume_usd": {
+          "m5": "4.9854305229",
+          "m15": "4.9854305229",
+          "m30": "4.9854305229",
+          "h1": "4.9854305229",
+          "h6": "4.9854305229",
+          "h24": "4.9854305229"
+        },
+        "reserve_in_usd": "1062.41469722636"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_9WRWunEbTdMjJK9ZiojqJGe4cGxX5Qn8TaLZ2tSMpump",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "pump-fun",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "id": "solana_Yn4XdxeT6dVYq5qTWpVBKwQFuYyCQRMngJzzqfHpump",
+      "type": "token",
+      "attributes": {
+        "address": "Yn4XdxeT6dVYq5qTWpVBKwQFuYyCQRMngJzzqfHpump",
+        "name": "Anthropic",
+        "symbol": "Anthropic",
+        "decimals": 6,
+        "image_url": "https://assets.geckoterminal.com/szuj95h6kw3axyv8sqscbitilk47",
+        "coingecko_coin_id": null
+      }
+    },
+    {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token",
+      "attributes": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "decimals": 9,
+        "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingecko_coin_id": "wrapped-solana"
+      }
+    },
+    {
+      "id": "pump-fun",
+      "type": "dex",
+      "attributes": {
+        "name": "Pump.fun"
+      }
+    },
+    {
+      "id": "solana_9WRWunEbTdMjJK9ZiojqJGe4cGxX5Qn8TaLZ2tSMpump",
+      "type": "token",
+      "attributes": {
+        "address": "9WRWunEbTdMjJK9ZiojqJGe4cGxX5Qn8TaLZ2tSMpump",
+        "name": "Oracle of Omaha",
+        "symbol": "ORACLE",
+        "decimals": 6,
+        "image_url": "https://assets.geckoterminal.com/g0trh1s1zsfshow96qudgm0o5en1",
+        "coingecko_coin_id": null
+      }
+    }
+  ]
+}
