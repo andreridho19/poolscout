@@ -11,6 +11,11 @@ executes anything (see the safety boundary below).
 
 Built for the Superteam × CoinGecko **Long Tail Hackathon** (AI Agents track).
 
+## Demo video
+
+**[Watch the 2:33 demo](demo/poolscout-demo.mp4)** — a real PoolScout scan: 20 brand-new Solana pools pulled from the CoinGecko Onchain API, scored, and the one pool that passed gets a prepared (paper, never executed) Jupiter trade ticket, with every number traced to the API field it came from.
+
+
 ## How CoinGecko API is used
 
 PoolScout was built for the Superteam × CoinGecko Long Tail Hackathon
